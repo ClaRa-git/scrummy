@@ -7,19 +7,39 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		7D250FDF2F98B09200B00888 /* TrailingIconLabelStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FDE2F98B09200B00888 /* TrailingIconLabelStyle.swift */; };
+		7D250FE12F98B28300B00888 /* ScrumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FE02F98B28300B00888 /* ScrumView.swift */; };
+		7D250FE32F98BA6400B00888 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FE22F98BA6400B00888 /* DetailView.swift */; };
+		7D250FE52F98CD2B00B00888 /* DetailEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FE42F98CD2B00B00888 /* DetailEditView.swift */; };
+		7D250FE72F98EBCD00B00888 /* ThemeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FE62F98EBCD00B00888 /* ThemeView.swift */; };
+		7D250FE92F98ED6400B00888 /* ThemePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FE82F98ED6400B00888 /* ThemePickerView.swift */; };
+		7D250FEB2F98F8A200B00888 /* ScrumStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D250FEA2F98F8A200B00888 /* ScrumStore.swift */; };
 		7DE115D52F97BD29000F9D9F /* ScrummyCfaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE115D42F97BD29000F9D9F /* ScrummyCfaApp.swift */; };
-		7DE115D72F97BD29000F9D9F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE115D62F97BD29000F9D9F /* ContentView.swift */; };
+		7DE115D72F97BD29000F9D9F /* MeetingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE115D62F97BD29000F9D9F /* MeetingView.swift */; };
 		7DE115D92F97BD2B000F9D9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7DE115D82F97BD2B000F9D9F /* Assets.xcassets */; };
 		7DE115DD2F97BD2B000F9D9F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7DE115DC2F97BD2B000F9D9F /* Preview Assets.xcassets */; };
+		7DE115E52F97C225000F9D9F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE115E42F97C225000F9D9F /* Theme.swift */; };
+		7DE115E72F97C4A0000F9D9F /* DailyScrum.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE115E62F97C4A0000F9D9F /* DailyScrum.swift */; };
+		7DE115E92F97C6AD000F9D9F /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE115E82F97C6AD000F9D9F /* CardView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		7D250FDE2F98B09200B00888 /* TrailingIconLabelStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailingIconLabelStyle.swift; sourceTree = "<group>"; };
+		7D250FE02F98B28300B00888 /* ScrumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrumView.swift; sourceTree = "<group>"; };
+		7D250FE22F98BA6400B00888 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		7D250FE42F98CD2B00B00888 /* DetailEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailEditView.swift; sourceTree = "<group>"; };
+		7D250FE62F98EBCD00B00888 /* ThemeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeView.swift; sourceTree = "<group>"; };
+		7D250FE82F98ED6400B00888 /* ThemePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemePickerView.swift; sourceTree = "<group>"; };
+		7D250FEA2F98F8A200B00888 /* ScrumStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrumStore.swift; sourceTree = "<group>"; };
 		7DE115D12F97BD29000F9D9F /* ScrummyCfa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScrummyCfa.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7DE115D42F97BD29000F9D9F /* ScrummyCfaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrummyCfaApp.swift; sourceTree = "<group>"; };
-		7DE115D62F97BD29000F9D9F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7DE115D62F97BD29000F9D9F /* MeetingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingView.swift; sourceTree = "<group>"; };
 		7DE115D82F97BD2B000F9D9F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7DE115DA2F97BD2B000F9D9F /* ScrummyCfa.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScrummyCfa.entitlements; sourceTree = "<group>"; };
 		7DE115DC2F97BD2B000F9D9F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		7DE115E42F97C225000F9D9F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		7DE115E62F97C4A0000F9D9F /* DailyScrum.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyScrum.swift; sourceTree = "<group>"; };
+		7DE115E82F97C6AD000F9D9F /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,11 +72,19 @@
 		7DE115D32F97BD29000F9D9F /* ScrummyCfa */ = {
 			isa = PBXGroup;
 			children = (
-				7DE115D42F97BD29000F9D9F /* ScrummyCfaApp.swift */,
-				7DE115D62F97BD29000F9D9F /* ContentView.swift */,
-				7DE115D82F97BD2B000F9D9F /* Assets.xcassets */,
 				7DE115DA2F97BD2B000F9D9F /* ScrummyCfa.entitlements */,
+				7DE115E82F97C6AD000F9D9F /* CardView.swift */,
+				7D250FE42F98CD2B00B00888 /* DetailEditView.swift */,
+				7D250FE22F98BA6400B00888 /* DetailView.swift */,
+				7DE115D62F97BD29000F9D9F /* MeetingView.swift */,
+				7DE115D42F97BD29000F9D9F /* ScrummyCfaApp.swift */,
+				7D250FE02F98B28300B00888 /* ScrumView.swift */,
+				7D250FE62F98EBCD00B00888 /* ThemeView.swift */,
+				7D250FDE2F98B09200B00888 /* TrailingIconLabelStyle.swift */,
+				7DE115D82F97BD2B000F9D9F /* Assets.xcassets */,
+				7DE115E32F97C1E8000F9D9F /* Models */,
 				7DE115DB2F97BD2B000F9D9F /* Preview Content */,
+				7D250FE82F98ED6400B00888 /* ThemePickerView.swift */,
 			);
 			path = ScrummyCfa;
 			sourceTree = "<group>";
@@ -67,6 +95,16 @@
 				7DE115DC2F97BD2B000F9D9F /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		7DE115E32F97C1E8000F9D9F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				7DE115E42F97C225000F9D9F /* Theme.swift */,
+				7DE115E62F97C4A0000F9D9F /* DailyScrum.swift */,
+				7D250FEA2F98F8A200B00888 /* ScrumStore.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -139,8 +177,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7DE115D72F97BD29000F9D9F /* ContentView.swift in Sources */,
+				7DE115E72F97C4A0000F9D9F /* DailyScrum.swift in Sources */,
+				7D250FE12F98B28300B00888 /* ScrumView.swift in Sources */,
+				7D250FE52F98CD2B00B00888 /* DetailEditView.swift in Sources */,
+				7D250FDF2F98B09200B00888 /* TrailingIconLabelStyle.swift in Sources */,
+				7DE115E52F97C225000F9D9F /* Theme.swift in Sources */,
+				7D250FE92F98ED6400B00888 /* ThemePickerView.swift in Sources */,
+				7DE115D72F97BD29000F9D9F /* MeetingView.swift in Sources */,
 				7DE115D52F97BD29000F9D9F /* ScrummyCfaApp.swift in Sources */,
+				7DE115E92F97C6AD000F9D9F /* CardView.swift in Sources */,
+				7D250FE72F98EBCD00B00888 /* ThemeView.swift in Sources */,
+				7D250FEB2F98F8A200B00888 /* ScrumStore.swift in Sources */,
+				7D250FE32F98BA6400B00888 /* DetailView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
